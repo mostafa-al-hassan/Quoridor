@@ -44,19 +44,19 @@ public class BfsPathFinder implements PathFinder {
             }
 
             // down
-            if (r + 1 < SIZE && !edgeBlockedDown(horiz, r, c)) {
+            if (r + 1 < SIZE && !edgeBlockedDown(horiz, r, c) && !visited[r + 1][c]) {
                 add(queue, visited, r + 1, c, dist + 1);
             }
             // up
-            if (r - 1 >= 0 && !edgeBlockedDown(horiz, r - 1, c)) {
+            if (r - 1 >= 0 && !edgeBlockedDown(horiz, r - 1, c) && !visited[r - 1][c]) {
                 add(queue, visited, r - 1, c, dist + 1);
             }
             // right
-            if (c + 1 < SIZE && !edgeBlockedRight(vert, r, c)) {
+            if (c + 1 < SIZE && !edgeBlockedRight(vert, r, c) && !visited[r][c + 1]) {
                 add(queue, visited, r, c + 1, dist + 1);
             }
             // left
-            if (c - 1 >= 0 && !edgeBlockedRight(vert, r, c - 1)) {
+            if (c - 1 >= 0 && !edgeBlockedRight(vert, r, c - 1) && !visited[r][c - 1]) {
                 add(queue, visited, r, c - 1, dist + 1);
             }
         }
