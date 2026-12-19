@@ -1,4 +1,4 @@
-package quoridian.engine;
+package quoridian.engine.model;
 
 /**
  * An immutable (row, col) coordinate on the 9x9 grid.

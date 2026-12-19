@@ -1,4 +1,4 @@
-package quoridian.engine;
+package quoridian.engine.model;
 
 import java.util.List;
 import java.util.Set;
@@ -43,7 +43,7 @@ public final class BoardState {
     /**
      * A new independent state. Used by search, which creates and evaluates many
      * states; each clone is fully independent.
-     */
+     *jj/
     public BoardState clone() {
         return new BoardState(pawns, walls, wallsLeft, currentPlayer);
     }

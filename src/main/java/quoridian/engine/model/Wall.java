@@ -1,4 +1,4 @@
-package quoridian.engine;
+package quoridian.engine.model;
 
 /**
  * An immutable wall: an orientation and an anchor (r, c), with r, c in [0, 7].

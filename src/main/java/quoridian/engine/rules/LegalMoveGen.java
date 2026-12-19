@@ -1,6 +1,8 @@
-package quoridian.engine;
+package quoridian.engine.rules;
 
 import java.util.List;
+
+import quoridian.engine.model.*;
 
 /**
  * Generates legal moves for a given state. Pure: it never mutates the state.

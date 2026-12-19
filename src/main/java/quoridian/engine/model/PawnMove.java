@@ -1,4 +1,4 @@
-package quoridian.engine;
+package quoridian.engine.model;
 
 /** A pawn move, optionally a jump over the opponent. */
 public class PawnMove extends Move {

@@ -1,4 +1,6 @@
-package quoridian.engine;
+package quoridian.engine.rules;
+
+import quoridian.engine.model.*;
 
 /**
  * BFS path-finding utility. Pure: it only measures distances and reachability.

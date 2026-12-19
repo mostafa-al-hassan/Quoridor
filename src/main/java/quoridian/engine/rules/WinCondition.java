@@ -1,4 +1,6 @@
-package quoridian.engine;
+package quoridian.engine.rules;
+
+import quoridian.engine.model.*;
 
 /**
  * Detects terminal states and winners. Pure.

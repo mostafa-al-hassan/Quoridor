@@ -1,4 +1,4 @@
-package quoridian.engine;
+package quoridian.engine.model;
 
 /**
  * Abstract move. Concrete moves return the resulting state via {@link #apply}.

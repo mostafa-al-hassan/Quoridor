@@ -1,4 +1,6 @@
-package quoridian.engine;
+package quoridian.engine.rules;
+
+import quoridian.engine.model.*;
 
 /**
  * The engine API that everyone else depends on.

@@ -1,4 +1,4 @@
-package quoridian.engine;
+package quoridian.engine.model;
 
 /** A wall placement move by a given player (0 or 1). */
 public class WallPlacement extends Move {
