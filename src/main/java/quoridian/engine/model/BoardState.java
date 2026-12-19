@@ -49,16 +49,31 @@ public final class BoardState {
     }
 
     /**
-     * TODO (Dev A): true if a pawn has reached the opposite base line.
+     * True if any pawn has reached its opposite base (goal) line.
+     *
+     * <p>A pawn wins the moment it stands on its {@link Pawn#goalRow() goal row};
+     * each pawn carries its own, so this is checked per pawn.</p>
      */
     public boolean isTerminal() {
-        throw new UnsupportedOperationException("Not implemented yet");
+        for (Pawn p : pawns) {
+            if (p.position().row() == p.goalRow()) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
-     * TODO (Dev A): the winning player, or {@code null} if the game is not over.
+     * The player whose pawn has reached the goal line, or {@code null} if the
+     * game is still in progress. At most one pawn can be on its goal row in a
+     * legal game, since players alternate turns.</p>
      */
     public Player winner() {
-        throw new UnsupportedOperationException("Not implemented yet");
+        for (Pawn p : pawns) {
+            if (p.position().row() == p.goalRow()) {
+                return p.player();
+            }
+        }
+        return null;
     }
 }
