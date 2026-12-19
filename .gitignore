@@ -1,0 +1,21 @@
+# Maven
+target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+*.ml
+
+# VS Code
+.vscode/
+
+# Other IDEs / build artifacts
+.project
+.pathmap.json
+.cproject
+.settings/
+
+# OS
+.DS_Store
