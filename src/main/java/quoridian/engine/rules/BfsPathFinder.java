@@ -4,6 +4,7 @@ import java.util.ArrayDeque;
 import java.util.Deque;
 
 import quoridian.engine.model.*;
+import quoridian.engine.rules.interfaces.PathFinder;
 
 /**
  * BFS path-finding implementation.

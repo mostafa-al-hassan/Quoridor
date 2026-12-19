@@ -1,4 +1,4 @@
-package quoridian.engine.rules;
+package quoridian.engine.rules.interfaces;
 
 import quoridian.engine.model.*;
 
