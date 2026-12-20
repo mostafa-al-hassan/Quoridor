@@ -15,7 +15,7 @@ import quoridian.engine.rules.interfaces.LegalMoveGen;
 /**
  * Legal move generator for pawns.
  *
- * <p>Implements the Quoridor pawn rules from the project spec (Section 2):
+ * <p>Implements the Quoridor pawn rules:
  * <ul>
  *   <li>A pawn moves one square orthogonally (never diagonally) into an empty
  *       cell, blocked by walls, the board edge, or the opponent pawn.</li>
@@ -95,20 +95,18 @@ public class LegalMoveGenImpl implements LegalMoveGen {
             moves.add(new PawnMove(from, new Position(straightRow, straightCol), true));
         }
 
-        // Diagonal landings: one square to either side of the straight landing.
-        // Perpendicular directions to (dr, dc) are (-dc, dr) and (dc, -dr).
+        // Diagonal landings: one square to either side of the opponent (same row/column
+        // as the opponent, not beyond it). Perpendicular directions to (dr, dc) are
+        // (-dc, dr) and (dc, -dr).
         int[][] perpendiculars = {{-dc, dr}, {dc, -dr}};
         for (int[] perp : perpendiculars) {
             int dRow = perp[0];
             int dCol = perp[1];
-            int diagRow = straightRow + dRow;
-            int diagCol = straightCol + dCol;
-            if (onBoard(diagRow, diagCol) && !isOccupied(diagRow, diagCol, state)) {
-                // The pawn exits from the opponent's square toward the side cell.
-                Position exitFrom = new Position(opponent.row() + dRow, opponent.col() + dCol);
-                if (!edgeBlockedFrom(opponent.row(), opponent.col(), exitFrom.row(), exitFrom.col(), grid)) {
-                    moves.add(new PawnMove(from, new Position(diagRow, diagCol), true));
-                }
+            int diagRow = opponent.row() + dRow;
+            int diagCol = opponent.col() + dCol;
+            if (onBoard(diagRow, diagCol) && !isOccupied(diagRow, diagCol, state)
+                    && !edgeBlockedFrom(opponent.row(), opponent.col(), diagRow, diagCol, grid)) {
+                moves.add(new PawnMove(from, new Position(diagRow, diagCol), true));
             }
         }
     }

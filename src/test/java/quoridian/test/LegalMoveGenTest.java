@@ -72,7 +72,8 @@ class LegalMoveGenTest {
     @Test
     void straightJumpWhenLandingIsClear() {
         // P1 (5,4) jumps over P2 (4,4): straight to (3,4) plus two diagonal
-        // sidesteps (3,3) and (3,5); plus the three normal moves down/left/right.
+        // sidesteps (4,3) and (4,5) — on P2's row beside P2; plus the three
+        // normal moves down/left/right.
         BoardState state = board(5, 4, 4, 4);
         List<PawnMove> moves = (List<PawnMove>) (List<?>) gen.pawnMoves(state);
         assertEquals(6, moves.size());
@@ -83,14 +84,14 @@ class LegalMoveGenTest {
         }
         assertEquals(3, jumps(moves).size());
         assertTrue(jumpLands.contains(new Position(3, 4)));
-        assertTrue(jumpLands.contains(new Position(3, 3)));
-        assertTrue(jumpLands.contains(new Position(3, 5)));
+        assertTrue(jumpLands.contains(new Position(4, 3)));
+        assertTrue(jumpLands.contains(new Position(4, 5)));
     }
 
     @Test
     void sidestepWhenStraightIsWallBlocked() {
-        // H(3,4) blocks the straight landing (3,4), so only the diagonal
-        // sidesteps (3,3) and (3,5) remain among the jumps.
+        // P1 (5,4) jumps over P2 (4,4). H(3,4) blocks the straight landing (3,4),
+        // so only the side jumps to (4,3) and (4,5) remain — on P2's row beside P2.
         BoardState state = board(5, 4, 4, 4, new Wall(Orientation.H, 3, 4));
         List<PawnMove> moves = (List<PawnMove>) (List<?>) gen.pawnMoves(state);
         assertEquals(5, moves.size()); // 3 normal + 2 sidesteps
@@ -100,8 +101,8 @@ class LegalMoveGenTest {
             jumpLands.add(m.to());
         }
         assertEquals(2, jumps(moves).size());
-        assertTrue(jumpLands.contains(new Position(3, 3)));
-        assertTrue(jumpLands.contains(new Position(3, 5)));
+        assertTrue(jumpLands.contains(new Position(4, 3)));
+        assertTrue(jumpLands.contains(new Position(4, 5)));
         assertFalse(jumpLands.contains(new Position(3, 4)));
     }
 
@@ -117,22 +118,22 @@ class LegalMoveGenTest {
 
     @Test
     void wallBlocksOneSidestep() {
-        // H(3,4) blocks the straight landing (3,4); V(4,3) blocks the edge
-        // between the opponent (4,4) and the left exit (4,3), so only the
-        // right sidestep (3,5) remains among the jumps.
+        // P1 (5,4) jumps over P2 (4,4). H(3,4) blocks straight landing (3,4);
+        // V(4,3) blocks the edge between P2 (4,4) and left side cell (4,3), so only
+        // the right sidestep (4,5) remains among the jumps.
         BoardState state = board(5, 4, 4, 4,
                 new Wall(Orientation.H, 3, 4), new Wall(Orientation.V, 4, 3));
         List<PawnMove> moves = (List<PawnMove>) (List<?>) gen.pawnMoves(state);
         // V(4,3) also blocks the left normal move, so only down/right remain.
         assertEquals(3, moves.size()); // 2 normal + 1 sidestep
         assertEquals(1, jumps(moves).size());
-        assertEquals(new Position(3, 5), jumps(moves).get(0).to());
+        assertEquals(new Position(4, 5), jumps(moves).get(0).to());
     }
 
     @Test
     void jumpNearSideEdgeOneSidestepOffBoard() {
-        // P1 (0,4) jumps right over P2 (0,5). Straight to (0,6); one sidestep
-        // (1,6) is on board, the other (-1,6) is off board.
+        // P1 (0,4) jumps right over P2 (0,5). Straight to (0,6); sidesteps are
+        // (-1,5) off board and (1,5) on board — on P2's column beside P2.
         BoardState state = board(0, 4, 0, 5);
         List<PawnMove> moves = (List<PawnMove>) (List<?>) gen.pawnMoves(state);
         assertEquals(4, moves.size()); // 2 normal (down,left) + 2 jumps (straight, one sidestep)
@@ -142,18 +143,24 @@ class LegalMoveGenTest {
             jumpLands.add(m.to());
         }
         assertTrue(jumpLands.contains(new Position(0, 6)));
-        assertTrue(jumpLands.contains(new Position(1, 6)));
-        assertFalse(jumpLands.contains(new Position(-1, 6)));
+        assertTrue(jumpLands.contains(new Position(1, 5)));
+        assertFalse(jumpLands.contains(new Position(-1, 5)));
     }
 
     @Test
-    void jumpTowardBoardEdgeGivesNoJump() {
-        // P1 (7,4) adjacent to P2 (8,4). Jumping down lands at (9,4) off board,
-        // and the sidesteps (9,3)/(9,5) are off board too, so no jump.
+    void jumpTowardBoardEdgeGivesSideJumps() {
+        // P1 (7,4) adjacent to P2 (8,4). Straight down (9,4) is off board, but
+        // the sidesteps (8,3) and (8,5) are on board — on P2's row beside P2.
         BoardState state = board(7, 4, 8, 4);
         List<PawnMove> moves = (List<PawnMove>) (List<?>) gen.pawnMoves(state);
-        assertEquals(3, moves.size()); // up, left, right — none is a jump
-        assertTrue(jumps(moves).isEmpty());
+        assertEquals(5, moves.size()); // 3 normal (up,left,right) + 2 sidesteps
+        assertEquals(2, jumps(moves).size());
+        Set<Position> jumpLands = new HashSet<>();
+        for (PawnMove m : jumps(moves)) {
+            jumpLands.add(m.to());
+        }
+        assertTrue(jumpLands.contains(new Position(8, 3)));
+        assertTrue(jumpLands.contains(new Position(8, 5)));
     }
 
     @Test
