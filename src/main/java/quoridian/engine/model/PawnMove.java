@@ -1,5 +1,8 @@
 package quoridian.engine.model;
 
+import java.util.ArrayList;
+import java.util.List;
+
 /** A pawn move, optionally a jump over the opponent. */
 public class PawnMove extends Move {
 
@@ -27,6 +30,18 @@ public class PawnMove extends Move {
 
     @Override
     public BoardState apply(BoardState state) {
-        throw new UnsupportedOperationException("Not implemented yet");
+        // Find the current player's pawn and move it to the destination.
+        // The caller (Game) has already validated that this move is legal.
+        List<Pawn> newPawns = new ArrayList<>();
+        for (Pawn p : state.pawns()) {
+            if (p.player().ordinal() == state.currentPlayer()) {
+                newPawns.add(new Pawn(to, p.player(), p.goalRow()));
+            } else {
+                newPawns.add(p);
+            }
+        }
+
+        int nextPlayer = 1 - state.currentPlayer();
+        return new BoardState(newPawns, state.walls(), state.wallsLeft(), nextPlayer);
     }
 }

@@ -1,5 +1,8 @@
 package quoridian.engine.model;
 
+import java.util.HashSet;
+import java.util.Set;
+
 /** A wall placement move by a given player (0 or 1). */
 public class WallPlacement extends Move {
 
@@ -21,6 +24,15 @@ public class WallPlacement extends Move {
 
     @Override
     public BoardState apply(BoardState state) {
-        throw new UnsupportedOperationException("Not implemented yet");
+        // Add the wall, decrement this player's wall supply, and pass the turn.
+        // The caller (Game) has already validated that this placement is legal.
+        Set<Wall> newWalls = new HashSet<>(state.walls());
+        newWalls.add(wall);
+
+        int[] newWallsLeft = state.wallsLeft().clone();
+        newWallsLeft[state.currentPlayer()]--;
+
+        int nextPlayer = 1 - state.currentPlayer();
+        return new BoardState(state.pawns(), newWalls, newWallsLeft, nextPlayer);
     }
 }
