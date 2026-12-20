@@ -1,9 +1,12 @@
 /**
- * JavaFX presentation and integration layer for Quoridor.
+ * (Dev C) JavaFX GUI and integration.
  *
- * <p>{@link quoridian.gui.MainApp} owns the current immutable game state,
- * delegates move validation to the engine, and runs AI search in a JavaFX
- * {@code Task} on a dedicated background executor. {@link quoridian.gui.BoardPane}
- * renders the 9x9 board, pawns, walls, and legal move targets.</p>
+ * <ul>
+ *   <li>{@code MainApp} - entry point, switches between menu and game.</li>
+ *   <li>{@code MenuView} - mode / AI level / side selection ({@code GameConfig}).</li>
+ *   <li>{@code GameView} - turn indicator, walls left, messages, undo/redo, reset.</li>
+ *   <li>{@code BoardCanvas} - board rendering, move highlighting, mouse input.</li>
+ *   <li>{@code GameController} - game flow; runs the AI on a background thread.</li>
+ * </ul>
  */
 package quoridian.gui;
