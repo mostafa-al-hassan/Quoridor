@@ -130,6 +130,23 @@ class LegalMoveGenTest {
     }
 
     @Test
+    void jumpNearSideEdgeOneSidestepOffBoard() {
+        // P1 (0,4) jumps right over P2 (0,5). Straight to (0,6); one sidestep
+        // (1,6) is on board, the other (-1,6) is off board.
+        BoardState state = board(0, 4, 0, 5);
+        List<PawnMove> moves = (List<PawnMove>) (List<?>) gen.pawnMoves(state);
+        assertEquals(4, moves.size()); // 2 normal (down,left) + 2 jumps (straight, one sidestep)
+        assertEquals(2, jumps(moves).size());
+        Set<Position> jumpLands = new HashSet<>();
+        for (PawnMove m : jumps(moves)) {
+            jumpLands.add(m.to());
+        }
+        assertTrue(jumpLands.contains(new Position(0, 6)));
+        assertTrue(jumpLands.contains(new Position(1, 6)));
+        assertFalse(jumpLands.contains(new Position(-1, 6)));
+    }
+
+    @Test
     void jumpTowardBoardEdgeGivesNoJump() {
         // P1 (7,4) adjacent to P2 (8,4). Jumping down lands at (9,4) off board,
         // and the sidesteps (9,3)/(9,5) are off board too, so no jump.

@@ -15,17 +15,22 @@ import quoridian.engine.rules.interfaces.LegalMoveGen;
 /**
  * Legal move generator for pawns.
  *
- * <p>A player either steps one square orthogonally into an empty cell or, when
- * the opponent is orthogonally adjacent, jumps over it. The jump may go
- * straight onto the square behind the opponent, or diagonally around it when a
- * wall or the board edge blocks the straight landing.</p>
+ * <p>Implements the Quoridor pawn rules from the project spec (Section 2):
+ * <ul>
+ *   <li>A pawn moves one square orthogonally (never diagonally) into an empty
+ *       cell, blocked by walls, the board edge, or the opponent pawn.</li>
+ *   <li>If the pawns are orthogonally adjacent and no wall blocks the jump, the
+ *       pawn may jump straight over the opponent onto the square behind.</li>
+ *   <li>If a wall or the board edge blocks the straight jump, the pawn may jump
+ *       diagonally to either side of the opponent.</li>
+ * </ul>
  *
- * <h2>Wall rule for jumps</h2>
- * <p>A wall blocks a move only across the edge the pawn actually crosses. For a
- * jump the pawn leaps over the opponent, so the wall <em>between</em> the two
- * pawns is irrelevant; only the edge from the opponent to the landing square
- * matters. This matches the official rule: a jump is legal whenever its landing
- * square is clear.</p>
+ * <p>A wall blocks a move only across the edge actually crossed. For a jump the
+ * pawn leaps over the opponent, so the wall between the two pawns does not
+ * matter for the landing — but it does prevent the jump from being initiated
+ * at all (a wall between the pawns blocks the jump itself). Only the edge from
+ * the opponent's square to the landing square matters for whether the landing
+ * is legal.</p>
  */
 public class LegalMoveGenImpl implements LegalMoveGen {
 
@@ -54,9 +59,9 @@ public class LegalMoveGenImpl implements LegalMoveGen {
 
             if (isAt(other.position(), nr, nc)) {
                 // Opponent sits on the adjacent square: only a jump is possible,
-                // and a jump is illegal if a wall separates the two pawns.
+                // and a wall between the pawns blocks the jump entirely.
                 if (!edgeBlockedFrom(r, c, nr, nc, grid)) {
-                    addJumps(moves, from, grid, dr, dc);
+                    addJumps(moves, from, state, grid, dr, dc);
                 }
             } else {
                 // Empty square: a normal step, allowed only if no wall blocks the edge.
@@ -69,31 +74,37 @@ public class LegalMoveGenImpl implements LegalMoveGen {
         return moves;
     }
 
-    private void addJumps(List<Move> moves, Position from, WallGrid grid, int dr, int dc) {
+    /**
+     * Adds all legal jumps from {@code from} in direction {@code (dr, dc)} over
+     * the adjacent opponent pawn.
+     *
+     * <p>The straight jump lands at {@code from + 2*(dr, dc)}. If that is blocked
+     * by a wall or the board edge, diagonal landings at the two perpendicular
+     * side squares are offered instead.</p>
+     */
+    private void addJumps(List<Move> moves, Position from, BoardState state, WallGrid grid, int dr, int dc) {
         int r = from.row();
         int c = from.col();
+        Position opponent = new Position(r + dr, c + dc);
 
         // Straight landing: two squares past the opponent, in the jump direction.
         int straightRow = r + 2 * dr;
         int straightCol = c + 2 * dc;
-        if (onBoard(straightRow, straightCol) && !isOccupied(straightRow, straightCol, from)) {
-            Position opponent = new Position(r + dr, c + dc);
-            Position landing = new Position(straightRow, straightCol);
-            if (!edgeBlockedFrom(opponent.row(), opponent.col(), landing.row(), landing.col(), grid)) {
-                moves.add(new PawnMove(from, landing, true));
-            }
+        if (onBoard(straightRow, straightCol) && !isOccupied(straightRow, straightCol, state)
+                && !edgeBlockedFrom(opponent.row(), opponent.col(), straightRow, straightCol, grid)) {
+            moves.add(new PawnMove(from, new Position(straightRow, straightCol), true));
         }
 
-        // Diagonal landings: one square to the side of the straight landing.
-        // The two perpendicular directions are (-dc, dr) and (dc, -dr).
+        // Diagonal landings: one square to either side of the straight landing.
+        // Perpendicular directions to (dr, dc) are (-dc, dr) and (dc, -dr).
         int[][] perpendiculars = {{-dc, dr}, {dc, -dr}};
         for (int[] perp : perpendiculars) {
             int dRow = perp[0];
             int dCol = perp[1];
             int diagRow = straightRow + dRow;
             int diagCol = straightCol + dCol;
-            if (onBoard(diagRow, diagCol) && !isOccupied(diagRow, diagCol, from)) {
-                Position opponent = new Position(r + dr, c + dc);
+            if (onBoard(diagRow, diagCol) && !isOccupied(diagRow, diagCol, state)) {
+                // The pawn exits from the opponent's square toward the side cell.
                 Position exitFrom = new Position(opponent.row() + dRow, opponent.col() + dCol);
                 if (!edgeBlockedFrom(opponent.row(), opponent.col(), exitFrom.row(), exitFrom.col(), grid)) {
                     moves.add(new PawnMove(from, new Position(diagRow, diagCol), true));
@@ -142,10 +153,18 @@ public class LegalMoveGenImpl implements LegalMoveGen {
         return pos.row() == row && pos.col() == col;
     }
 
-    private static boolean isOccupied(int row, int col, Position from) {
-        // Only two pawns exist; the opponent's square is the only one that can
-        // block a landing (the pawn's own square is {@code from}, never a target).
-        return isAt(from, row, col);
+    /**
+     * True if any pawn currently stands on {@code (row, col)}. Checks both
+     * pawns on the board so landing-square occupancy is correct even if the
+     * game later supports more players.
+     */
+    private static boolean isOccupied(int row, int col, BoardState state) {
+        for (Pawn p : state.pawns()) {
+            if (isAt(p.position(), row, col)) {
+                return true;
+            }
+        }
+        return false;
     }
 
     /**
