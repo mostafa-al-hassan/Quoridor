@@ -1,10 +1,13 @@
 package quoridian.engine.rules;
 
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 
 import quoridian.engine.model.BoardState;
 import quoridian.engine.model.Move;
+import quoridian.engine.model.Orientation;
 import quoridian.engine.model.Pawn;
 import quoridian.engine.model.PawnMove;
 import quoridian.engine.model.Position;
@@ -111,16 +114,92 @@ public class LegalMoveGenImpl implements LegalMoveGen {
         }
     }
 
-    // Phase 4: wall generation + validity (uses the path rule).
-
     @Override
     public List<WallPlacement> wallPlacements(BoardState state) {
-        throw new UnsupportedOperationException("Phase 4: wall placement generation");
+        List<WallPlacement> placements = new ArrayList<>();
+        int player = state.currentPlayer();
+        if (state.wallsLeft()[player] <= 0) {
+            return placements; // no walls left to place
+        }
+
+        // Try every possible wall anchor: H(r,c) and V(r,c) for r,c in [0, 7].
+        for (int r = 0; r < WallGrid.SIZE - 1; r++) {
+            for (int c = 0; c < WallGrid.SIZE - 1; c++) {
+                Wall h = new Wall(Orientation.H, r, c);
+                Wall v = new Wall(Orientation.V, r, c);
+                if (isWallValid(state, h)) {
+                    placements.add(new WallPlacement(h, player));
+                }
+                if (isWallValid(state, v)) {
+                    placements.add(new WallPlacement(v, player));
+                }
+            }
+        }
+
+        return placements;
     }
 
+    /**
+     * True if {@code wall} can be placed on {@code state} without breaking the
+     * Quoridor wall rules (Section 2 of the project spec):
+     * <ul>
+     *   <li>No overlap: the wall must not share any groove segment with an
+     *       existing wall of the same orientation.</li>
+     *   <li>No cross: the wall must not pass through the centre point of an
+     *       existing wall of the opposite orientation.</li>
+     *   <li>Path rule: after placing it, both players must still have a path to
+     *       their goal row (checked with BFS).</li>
+     * </ul>
+     */
     @Override
     public boolean isWallValid(BoardState state, Wall wall) {
-        throw new UnsupportedOperationException("Phase 4: wall validity + path rule");
+        // No overlap with existing walls of the same orientation.
+        for (Wall existing : state.walls()) {
+            if (existing.orientation() == wall.orientation() && overlaps(existing, wall)) {
+                return false;
+            }
+            if (existing.orientation() != wall.orientation() && crosses(existing, wall)) {
+                return false;
+            }
+        }
+
+        // Path rule: placing this wall must not strand either player.
+        Set<Wall> updated = new HashSet<>(state.walls());
+        updated.add(wall);
+        BoardState hypothetical = new BoardState(state.pawns(), updated, state.wallsLeft(), state.currentPlayer());
+        BfsPathFinder finder = new BfsPathFinder();
+        return finder.shortestPath(hypothetical, 0) != -1
+                && finder.shortestPath(hypothetical, 1) != -1;
+    }
+
+    // --- wall overlap / crossing rules -------------------------------------
+
+    /**
+     * Two walls of the same orientation overlap if they share any groove
+     * segment. H(r,c) covers edges below (r,c) and (r,c+1); V(r,c) covers
+     * edges right of (r,c) and (r+1,c).
+     */
+    private static boolean overlaps(Wall a, Wall b) {
+        if (a.orientation() == Orientation.H) {
+            return a.r() == b.r() && Math.abs(a.c() - b.c()) <= 1;
+        }
+        return a.c() == b.c() && Math.abs(a.r() - b.r()) <= 1;
+    }
+
+    /**
+     * Two walls of opposite orientations cross if they share a centre point.
+     * H(r,c) crosses V(r,c) and V(r-1,c); equivalently V(r,c) crosses H(r,c),
+     * H(r+1,c), H(r,c-1), H(r+1,c-1).
+     */
+    private static boolean crosses(Wall h, Wall v) {
+        // Ensure h is horizontal, v is vertical.
+        if (h.orientation() == Orientation.V) {
+            Wall tmp = h;
+            h = v;
+            v = tmp;
+        }
+        // H(r,c) crosses V(r,c) and V(r-1,c): same column, same or one-above row.
+        return v.c() == h.c() && (v.r() == h.r() || v.r() == h.r() - 1);
     }
 
     // --- helpers -----------------------------------------------------------
