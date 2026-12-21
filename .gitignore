@@ -7,6 +7,8 @@ target/
 *.ipr
 *.iws
 *.ml
+experiments_out/moves.csv
+
 
 # VS Code
 .vscode/
