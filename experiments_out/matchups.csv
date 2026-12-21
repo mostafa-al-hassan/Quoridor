@@ -1,0 +1,251 @@
+matchup,game_index,p0_bot,p1_bot,starter,winner,end_reason,turns,p0_total_ms,p1_total_ms,p0_max_ms,p1_max_ms
+EASY VS MEDIUM,0,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,139,0,71
+EASY VS MEDIUM,1,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,194,0,34,0
+EASY VS MEDIUM,2,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,19,0,5
+EASY VS MEDIUM,3,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,106,0,20,0
+EASY VS MEDIUM,4,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,21,0,6
+EASY VS MEDIUM,5,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,105,0,17,0
+EASY VS MEDIUM,6,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,19,0,5
+EASY VS MEDIUM,7,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,75,0,11,0
+EASY VS MEDIUM,8,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,30,0,10
+EASY VS MEDIUM,9,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,90,0,13,0
+EASY VS MEDIUM,10,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,16,0,5
+EASY VS MEDIUM,11,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,77,0,11,0
+EASY VS MEDIUM,12,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,9,0,2
+EASY VS MEDIUM,13,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,65,0,12,0
+EASY VS MEDIUM,14,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,19,0,6
+EASY VS MEDIUM,15,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,70,0,10,0
+EASY VS MEDIUM,16,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,14,0,4
+EASY VS MEDIUM,17,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,64,0,10,0
+EASY VS MEDIUM,18,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,13,0,3
+EASY VS MEDIUM,19,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,56,0,8,0
+EASY VS MEDIUM,20,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,12,0,5
+EASY VS MEDIUM,21,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,68,0,13,0
+EASY VS MEDIUM,22,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,11,0,3
+EASY VS MEDIUM,23,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,66,0,11,0
+EASY VS MEDIUM,24,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,13,0,3
+EASY VS MEDIUM,25,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,82,0,14,0
+EASY VS MEDIUM,26,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,16,0,5
+EASY VS MEDIUM,27,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,55,0,11,0
+EASY VS MEDIUM,28,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,10,0,3
+EASY VS MEDIUM,29,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,47,0,10,0
+EASY VS MEDIUM,30,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,9,0,3
+EASY VS MEDIUM,31,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,46,0,7,0
+EASY VS MEDIUM,32,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,11,0,3
+EASY VS MEDIUM,33,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,58,0,11,0
+EASY VS MEDIUM,34,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,8,0,2
+EASY VS MEDIUM,35,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,57,0,8,0
+EASY VS MEDIUM,36,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,11,0,3
+EASY VS MEDIUM,37,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,48,0,8,0
+EASY VS MEDIUM,38,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,21,0,9
+EASY VS MEDIUM,39,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,76,0,13,0
+EASY VS MEDIUM,40,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,10,0,4
+EASY VS MEDIUM,41,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,63,0,10,0
+EASY VS MEDIUM,42,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,14,0,3
+EASY VS MEDIUM,43,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,84,0,12,0
+EASY VS MEDIUM,44,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,14,0,4
+EASY VS MEDIUM,45,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,70,0,11,0
+EASY VS MEDIUM,46,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,16,0,5
+EASY VS MEDIUM,47,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,72,0,12,0
+EASY VS MEDIUM,48,Easy (greedy shortest path),Medium (alpha-beta depth 3),0,1,GOAL,14,0,16,0,4
+EASY VS MEDIUM,49,Medium (alpha-beta depth 3),Easy (greedy shortest path),1,0,GOAL,29,64,0,10,0
+EASY VS HARD,0,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,1,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52686,0,1850,0
+EASY VS HARD,2,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,3,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52485,0,1850,0
+EASY VS HARD,4,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,5,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52436,0,1850,0
+EASY VS HARD,6,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,7,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52357,0,1850,0
+EASY VS HARD,8,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,9,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52665,0,1850,0
+EASY VS HARD,10,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,11,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52739,0,1850,0
+EASY VS HARD,12,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,13,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52528,0,1850,0
+EASY VS HARD,14,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,32,0,27750,0,1850
+EASY VS HARD,15,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52404,0,1850,0
+EASY VS HARD,16,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,32,0,27750,0,1850
+EASY VS HARD,17,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52407,0,1850,0
+EASY VS HARD,18,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,19,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,137138,0,83063,0
+EASY VS HARD,20,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29619,0,1869
+EASY VS HARD,21,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52428,0,1850,0
+EASY VS HARD,22,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,23,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,31,27750,0,1850,0
+EASY VS HARD,24,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,25,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,1168744,0,820188,0
+EASY VS HARD,26,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,27,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52345,0,1850,0
+EASY VS HARD,28,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,29,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,124712,0,72303,0
+EASY VS HARD,30,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,32,0,119998,0,94056
+EASY VS HARD,31,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52338,0,1850,0
+EASY VS HARD,32,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,33,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,1,GOAL,66,52333,0,1850,0
+EASY VS HARD,34,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,32,0,27757,0,1857
+EASY VS HARD,35,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,29,25900,0,1850,0
+EASY VS HARD,36,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,37,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,65,52587,0,1850,0
+EASY VS HARD,38,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,39,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,65,52575,0,1850,0
+EASY VS HARD,40,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,41,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,65,52562,0,1850,0
+EASY VS HARD,42,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,32,0,27750,0,1850
+EASY VS HARD,43,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,31,765148,0,739216,0
+EASY VS HARD,44,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,45,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,65,52584,0,1850,0
+EASY VS HARD,46,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,47,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,65,52653,0,1850,0
+EASY VS HARD,48,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,34,0,29600,0,1850
+EASY VS HARD,49,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),1,0,GOAL,65,52634,0,1850,0
+MEDIUM VS HARD,0,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,56,56563,8,1850
+MEDIUM VS HARD,1,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39287,25,1850,5
+MEDIUM VS HARD,2,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,56,56662,10,1850
+MEDIUM VS HARD,3,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39279,26,1850,5
+MEDIUM VS HARD,4,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,52,56539,9,1850
+MEDIUM VS HARD,5,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39282,24,1850,5
+MEDIUM VS HARD,6,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,51,56497,8,1850
+MEDIUM VS HARD,7,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39277,28,1850,5
+MEDIUM VS HARD,8,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,63,57308,10,1853
+MEDIUM VS HARD,9,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39916,63,1850,11
+MEDIUM VS HARD,10,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,70,135,50600,21,1850
+MEDIUM VS HARD,11,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39757,69,1850,14
+MEDIUM VS HARD,12,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,72,123,52127,24,1850
+MEDIUM VS HARD,13,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39770,82,1850,17
+MEDIUM VS HARD,14,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,0,GOAL,81,125,62137,20,1850
+MEDIUM VS HARD,15,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39785,76,1850,16
+MEDIUM VS HARD,16,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,72,109,52184,20,1850
+MEDIUM VS HARD,17,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39842,98,1850,17
+MEDIUM VS HARD,18,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,72,116,52201,31,1850
+MEDIUM VS HARD,19,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39911,82,1850,14
+MEDIUM VS HARD,20,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,83,57337,25,1865
+MEDIUM VS HARD,21,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39287,26,1850,5
+MEDIUM VS HARD,22,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,51,56513,8,1850
+MEDIUM VS HARD,23,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39280,25,1850,5
+MEDIUM VS HARD,24,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,51,56529,8,1851
+MEDIUM VS HARD,25,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39283,24,1850,5
+MEDIUM VS HARD,26,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,56,56500,9,1850
+MEDIUM VS HARD,27,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39394,27,1850,5
+MEDIUM VS HARD,28,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,53,56492,9,1850
+MEDIUM VS HARD,29,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39288,25,1850,5
+MEDIUM VS HARD,30,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,51,56523,7,1850
+MEDIUM VS HARD,31,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39283,25,1850,5
+MEDIUM VS HARD,32,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,54,56551,8,1850
+MEDIUM VS HARD,33,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39410,36,1850,5
+MEDIUM VS HARD,34,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,70,56823,10,1850
+MEDIUM VS HARD,35,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39410,37,1850,8
+MEDIUM VS HARD,36,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,69,56933,10,1851
+MEDIUM VS HARD,37,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,67,43526,95,1850,24
+MEDIUM VS HARD,38,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,66,206,1871346,57,993445
+MEDIUM VS HARD,39,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39450,36,1850,6
+MEDIUM VS HARD,40,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,79,56833,11,1850
+MEDIUM VS HARD,41,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39388,36,1850,7
+MEDIUM VS HARD,42,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,83,59361,11,1850
+MEDIUM VS HARD,43,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,307579,124,270040,24
+MEDIUM VS HARD,44,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,77,56850,10,1850
+MEDIUM VS HARD,45,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,39425,38,1850,9
+MEDIUM VS HARD,46,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,68,56814,10,1850
+MEDIUM VS HARD,47,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,67,1459081,150,901580,33
+MEDIUM VS HARD,48,Medium (alpha-beta depth 3),Hard (alpha-beta + iterative deepening; 2000 ms),0,1,GOAL,78,104,57001,21,1850
+MEDIUM VS HARD,49,Hard (alpha-beta + iterative deepening; 2000 ms),Medium (alpha-beta depth 3),1,0,GOAL,63,1941602,506,1903832,239
+HARD VS RANDOM,0,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25980,0,1850,0
+HARD VS RANDOM,1,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17064,0,1850
+HARD VS RANDOM,2,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25991,0,1871,0
+HARD VS RANDOM,3,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17049,0,1850
+HARD VS RANDOM,4,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25921,0,1850,0
+HARD VS RANDOM,5,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17297,0,1850
+HARD VS RANDOM,6,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25944,0,1850,0
+HARD VS RANDOM,7,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17045,0,1850
+HARD VS RANDOM,8,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25907,0,1850,0
+HARD VS RANDOM,9,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17052,0,1850
+HARD VS RANDOM,10,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25899,0,1850,0
+HARD VS RANDOM,11,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17055,0,1850
+HARD VS RANDOM,12,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,26054,0,1850,0
+HARD VS RANDOM,13,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17070,0,1850
+HARD VS RANDOM,14,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,26065,0,1850,0
+HARD VS RANDOM,15,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17093,0,1850
+HARD VS RANDOM,16,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25993,0,1850,0
+HARD VS RANDOM,17,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17066,0,1850
+HARD VS RANDOM,18,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25927,0,1850,0
+HARD VS RANDOM,19,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17039,0,1850
+HARD VS RANDOM,20,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,860266,0,835424,0
+HARD VS RANDOM,21,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17040,0,1850
+HARD VS RANDOM,22,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,26105,0,1850,0
+HARD VS RANDOM,23,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17054,0,1850
+HARD VS RANDOM,24,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,26049,0,1850,0
+HARD VS RANDOM,25,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17050,0,1850
+HARD VS RANDOM,26,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,26036,0,1850,0
+HARD VS RANDOM,27,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17037,0,1850
+HARD VS RANDOM,28,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25903,0,1850,0
+HARD VS RANDOM,29,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17072,0,1850
+HARD VS RANDOM,30,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25959,0,1850,0
+HARD VS RANDOM,31,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,478444,0,460473
+HARD VS RANDOM,32,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25916,0,1858,0
+HARD VS RANDOM,33,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17046,0,1850
+HARD VS RANDOM,34,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,26081,0,1850,0
+HARD VS RANDOM,35,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17037,0,1850
+HARD VS RANDOM,36,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25889,0,1850,0
+HARD VS RANDOM,37,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17045,0,1850
+HARD VS RANDOM,38,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25938,0,1850,0
+HARD VS RANDOM,39,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17048,0,1850
+HARD VS RANDOM,40,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,31,19702,0,1857,0
+HARD VS RANDOM,41,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,989430,0,973882
+HARD VS RANDOM,42,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,26094,0,1850,0
+HARD VS RANDOM,43,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17157,0,1850
+HARD VS RANDOM,44,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25999,0,1850,0
+HARD VS RANDOM,45,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17042,0,1850
+HARD VS RANDOM,46,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25934,0,1850,0
+HARD VS RANDOM,47,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17043,0,1850
+HARD VS RANDOM,48,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (random legal move),0,0,GOAL,39,25907,0,1850,0
+HARD VS RANDOM,49,Easy (random legal move),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,22,0,17060,0,1850
+HARD VS GREEDY,0,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,27,84259,0,62057,0
+HARD VS GREEDY,1,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,2,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52334,0,1850,0
+HARD VS GREEDY,3,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,4,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52355,0,1850,0
+HARD VS GREEDY,5,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,6,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52363,0,1850,0
+HARD VS GREEDY,7,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,8,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,53971,0,1850,0
+HARD VS GREEDY,9,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,123474,0,95722
+HARD VS GREEDY,10,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52324,0,1850,0
+HARD VS GREEDY,11,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27750,0,1850
+HARD VS GREEDY,12,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,31,27750,0,1850,0
+HARD VS GREEDY,13,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,14,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52384,0,1850,0
+HARD VS GREEDY,15,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,16,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,53717,0,1850,0
+HARD VS GREEDY,17,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27750,0,1850
+HARD VS GREEDY,18,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,27,220915,0,198715,0
+HARD VS GREEDY,19,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,20,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52323,0,1850,0
+HARD VS GREEDY,21,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,22,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52323,0,1850,0
+HARD VS GREEDY,23,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,354566,0,326816
+HARD VS GREEDY,24,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,62,49111,0,1853,0
+HARD VS GREEDY,25,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27751,0,1851
+HARD VS GREEDY,26,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,23,20350,0,1850,0
+HARD VS GREEDY,27,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27757,0,1854
+HARD VS GREEDY,28,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,31,27750,0,1850,0
+HARD VS GREEDY,29,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,30,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,65,52561,0,1850,0
+HARD VS GREEDY,31,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,32,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,65,52576,0,1850,0
+HARD VS GREEDY,33,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,34,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,65,52556,0,1850,0
+HARD VS GREEDY,35,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27760,0,1860
+HARD VS GREEDY,36,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,31,27750,0,1850,0
+HARD VS GREEDY,37,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27750,0,1850
+HARD VS GREEDY,38,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,31,27750,0,1850,0
+HARD VS GREEDY,39,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27750,0,1850
+HARD VS GREEDY,40,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,31,27750,0,1850,0
+HARD VS GREEDY,41,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,42,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,65,52587,0,1850,0
+HARD VS GREEDY,43,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,44,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,1,GOAL,66,52602,0,1850,0
+HARD VS GREEDY,45,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,32,0,27750,0,1850
+HARD VS GREEDY,46,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,27,24052,0,1852,0
+HARD VS GREEDY,47,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
+HARD VS GREEDY,48,Hard (alpha-beta + iterative deepening; 2000 ms),Easy (greedy shortest path),0,0,GOAL,65,52576,0,1850,0
+HARD VS GREEDY,49,Easy (greedy shortest path),Hard (alpha-beta + iterative deepening; 2000 ms),1,1,GOAL,34,0,29600,0,1850
