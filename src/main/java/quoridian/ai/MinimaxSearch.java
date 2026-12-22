@@ -53,17 +53,28 @@ final class MinimaxSearch {
         return nodes;
     }
 
+    /** Search every root move to {@code depth}; no repetition history. See the 4-argument form. */
+    RootResult searchRoot(BoardState root, List<Move> rootMoves, int depth) {
+        return searchRoot(root, rootMoves, depth, null);
+    }
+
     /**
      * Search every root move to {@code depth} plies and return the best one. Ties keep the
      * first move in the given order. {@code rootMoves} must be non-empty.
+     *
+     * <p>{@code repetition} (may be null) subtracts a penalty from moves that return to a
+     * square already visited with the same walls (see {@link RepetitionTracker}).</p>
      */
-    RootResult searchRoot(BoardState root, List<Move> rootMoves, int depth) {
+    RootResult searchRoot(BoardState root, List<Move> rootMoves, int depth, RepetitionTracker repetition) {
         int me = root.currentPlayer();
         Move bestMove = rootMoves.get(0);
         double best = -INF;
         double alpha = -INF;
         for (Move m : rootMoves) {
-            double v = search(m.apply(root), depth - 1, alpha, INF, me);
+            BoardState child = m.apply(root);
+            double penalty = repetition == null ? 0 : repetition.penalty(child, me);
+            // v - penalty > alpha  <=>  v > alpha + penalty, so the window can be shifted.
+            double v = search(child, depth - 1, alpha + penalty, INF, me) - penalty;
             if (v > best) {
                 best = v;
                 bestMove = m;
