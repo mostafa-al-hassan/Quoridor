@@ -18,6 +18,7 @@ public final class MinimaxAI implements IAI {
     private final boolean alphaBeta;
     private final MoveGenerator generator = new MoveGenerator();
     private final MinimaxSearch search;
+    private final RepetitionTracker repetition = new RepetitionTracker();
 
     private SearchStats stats = SearchStats.NONE;
     private double lastScore;
@@ -46,10 +47,11 @@ public final class MinimaxAI implements IAI {
         search.reset(Long.MAX_VALUE);
         Move best = moves.get(0);
         if (moves.size() > 1) {
-            MinimaxSearch.RootResult r = search.searchRoot(state, moves, depth);
+            MinimaxSearch.RootResult r = search.searchRoot(state, moves, depth, repetition);
             best = r.move();
             lastScore = r.score();
         }
+        repetition.record(best.apply(state), state.currentPlayer());
         long ms = (System.nanoTime() - start) / 1_000_000;
         stats = new SearchStats(search.nodes(), depth, ms, false);
         return best;
@@ -58,6 +60,11 @@ public final class MinimaxAI implements IAI {
     /** Minimax value of the root position for the player to move (for tests / experiments). */
     public double lastScore() {
         return lastScore;
+    }
+
+    @Override
+    public void newGame() {
+        repetition.clear();
     }
 
     @Override
