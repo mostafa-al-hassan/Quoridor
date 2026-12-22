@@ -19,6 +19,10 @@ public interface IAI {
     /** Short display name, e.g. "Hard (alpha-beta + ID, 2000 ms)". */
     String name();
 
+    /** Forget anything remembered from a previous game. Call when the game is reset. */
+    default void newGame() {
+    }
+
     /** Statistics of the most recent {@link #chooseMove} call (nodes, depth, time). */
     default SearchStats lastStats() {
         return SearchStats.NONE;
