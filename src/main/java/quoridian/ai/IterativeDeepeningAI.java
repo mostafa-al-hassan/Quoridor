@@ -27,6 +27,7 @@ public final class IterativeDeepeningAI implements IAI {
     private final long safetyMarginMs;
     private final MoveGenerator generator = new MoveGenerator();
     private final MinimaxSearch search;
+    private final RepetitionTracker repetition = new RepetitionTracker();
 
     private SearchStats stats = SearchStats.NONE;
 
@@ -58,7 +59,7 @@ public final class IterativeDeepeningAI implements IAI {
         if (moves.size() > 1) {
             for (int depth = 1; depth <= MAX_DEPTH; depth++) {
                 try {
-                    MinimaxSearch.RootResult r = search.searchRoot(state, moves, depth);
+                    MinimaxSearch.RootResult r = search.searchRoot(state, moves, depth, repetition);
                     best = r.move();
                     depthReached = depth;
                     moves = bestFirst(moves, best); // principal-variation move first next time
@@ -72,6 +73,7 @@ public final class IterativeDeepeningAI implements IAI {
             }
         }
 
+        repetition.record(best.apply(state), state.currentPlayer());
         long ms = (System.nanoTime() - start) / 1_000_000;
         stats = new SearchStats(search.nodes(), depthReached, ms, timedOut);
         return best;
@@ -86,6 +88,11 @@ public final class IterativeDeepeningAI implements IAI {
             }
         }
         return out;
+    }
+
+    @Override
+    public void newGame() {
+        repetition.clear();
     }
 
     @Override
