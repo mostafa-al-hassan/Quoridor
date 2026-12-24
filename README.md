@@ -46,18 +46,9 @@ required by the project spec:
 
 ## Screenshots
 
-> Add actual screenshots from your machine by dragging the image files into the
-> `docs/screenshots/` folder and replacing the paths below.
-
-1. **Main menu** — choose game mode and AI difficulty.
-   ![Main menu](docs/screenshots/menu.png)
-
-2. **In-game board** — turn indicator, walls-left counters, valid-move
-   highlighting and wall preview.
-   ![Board](docs/screenshots/board.png)
-
-3. **Human vs Computer** — the computer thinking at the Hard level.
-   ![AI play](docs/screenshots/ai-play.png)
+   ![screenshot1](screenshots/pic1.jpeg)
+   ![screenshot2](screenshots/pic2.jpeg)
+   ![screenshot3](screenshots/pic3.jpeg)
 
 ---
 
