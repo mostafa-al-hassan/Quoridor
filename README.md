@@ -46,9 +46,9 @@ required by the project spec:
 
 ## Screenshots
 
-   ![screenshot1](screenshots/pic1.jpeg)
-   ![screenshot2](screenshots/pic2.jpeg)
-   ![screenshot3](screenshots/pic3.jpeg)
+    <img src="screenshots/pic1.jpeg" width="600" height="400">
+    <img src="screenshots/pic2.jpg" width="600" height="400">
+    <img src="screenshots/pic3.jpg" width="600" height="400">
 
 ---
 
