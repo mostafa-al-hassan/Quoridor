@@ -46,10 +46,11 @@ required by the project spec:
 
 ## Screenshots
 
+```html
     <img src="screenshots/pic1.jpeg" width="600" height="400">
     <img src="screenshots/pic2.jpg" width="600" height="400">
     <img src="screenshots/pic3.jpg" width="600" height="400">
-
+```
 ---
 
 ## Installation
