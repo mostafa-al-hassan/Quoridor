@@ -11,9 +11,6 @@ harness used to measure the AI.
 
 [▶ Watch the demo video](https://drive.google.com/file/d/1SRqA4Iuvj_EthY7L0iVmRqN21_-RQhfi/view?usp=sharing)
 
-*(3–5 minutes: game setup and UI overview, Human vs Human play, and Human vs
-Computer play at each AI level.)*
-
 ---
 
 ## Project overview
@@ -197,23 +194,3 @@ application), the game orchestration, and the AI (search correctness, AI
 behaviour, pruning savings, weight sensitivity).
 
 ---
-
-## Team members
-
-| Role | Responsibility | Name / ID |
-| --- | --- | --- |
-| Dev A | Game engine & pathfinding | <your name> — <ID> |
-| Dev B | AI (minimax, alpha-beta, iterative deepening, evaluation) | <your name> — <ID> |
-| Dev C | GUI (JavaFX) | <your name> — <ID> |
-| Dev D | Testing & experiments | <your name> — <ID> |
-
-*(Replace the placeholders with the team's names and student IDs. The names must
-appear on the top page of the submitted report.)*
-
----
-
-## References
-
-- Official Quoridor rules and the BoardGameGeek page for Quoridor.
-- Quoridor rules as implemented follow the standard ruleset described in the
-  project specification (CSE472s Fall 2026).
