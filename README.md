@@ -182,15 +182,3 @@ Package responsibilities:
 - **`Experiments`** — match runner that records results for the report.
 
 ---
-
-## Testing
-
-```bash
-mvn test
-```
-
-Covers the rules engine (path rule, jumps, wall validity, win detection, move
-application), the game orchestration, and the AI (search correctness, AI
-behaviour, pruning savings, weight sensitivity).
-
----
